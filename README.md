@@ -30,3 +30,13 @@
 
 ![Lesson3](/GIFs/Lesson3GravityInSpace.gif)
 
+## Lesson number: 4 solarsystem
+
+## Code:
+
+[Direct link to the code:](https://github.com/QO-O/Linear-Algebra/tree/main/Assets/M6/Lesson4)
+
+## GIF:
+
+![Lesson3](/GIFs/Lesson4SolarSystem.gif)
+
