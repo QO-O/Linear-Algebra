@@ -19,3 +19,14 @@
 ## GIF:
 
 ![Lesson2](/GIFs/Lesson2ReflectionLine.gif)
+
+## Lesson number: 3 gravity in space
+
+## Code:
+
+[Direct link to the code:](https://github.com/QO-O/Linear-Algebra/tree/main/Assets/M6/Lesson3)
+
+## GIF:
+
+![Lesson3](/GIFs/Lesson3GravityInSpace.gif)
+
