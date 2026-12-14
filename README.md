@@ -8,7 +8,7 @@
 
 ## GIF:
 
-![Lesson1](/GIFS/Lesson1SimpleMesh.gif)
+![Lesson1](/GIFs/Lesson1SimpleMesh.gif)
 
 ## Lesson number: 2 reflection line
 
@@ -18,5 +18,4 @@
 
 ## GIF:
 
-![Lesson2](/GIFS/Lesson2ReflectionLine.gif)
-
+![Lesson2](/GIFs/Lesson2ReflectionLine.gif)
